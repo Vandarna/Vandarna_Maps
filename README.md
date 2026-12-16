@@ -1,19 +1,20 @@
 # Vandarna offline maps
 
-Offline basemap packs for Bulgaria, compiled by Vandarna for the Vandarna app.
+Offline basemap of Bulgaria, compiled by Vandarna for the Vandarna app.
 
-- **What these are:** raster MBTiles (256 px PNG, zoom 6-15) rendered by us. They are not official OsmAnd or Organic Maps files and do not work as such.
-- **Map data:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Extract: [Geofabrik, Bulgaria](https://download.geofabrik.de/europe/bulgaria.html).
-- **Distribution:** the packs are published here as GitHub Release assets so the Vandarna app can download them. If you reuse them, keep the OpenStreetMap attribution above.
+- **What this is:** one raster MBTiles file (256 px PNG, zoom 6-15) rendered by us. It is not an official OsmAnd or Organic Maps file and does not work as one.
+- **Map data:** (c) [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Extract: [Geofabrik, Bulgaria](https://download.geofabrik.de/europe/bulgaria.html).
+- **Coverage:** clipped to Bulgaria's OpenStreetMap admin boundary (relation [186382](https://www.openstreetmap.org/relation/186382)), cut along the coastline so the territorial sea is excluded. Border tiles are transparent outside the country.
+- **Distribution:** the pack is published here as a GitHub Release asset so the Vandarna app can download it. If you reuse it, keep the OpenStreetMap attribution above.
 
 ## Contents
 
-The default branch holds only this file, `manifest.json` and `versions.json`. The `.mbtiles` files are never committed; they are assets of the GitHub Releases.
+The default branch holds only this file, `manifest.json` and `versions.json`. MBTiles files are never committed; they are Release assets.
 
-| File | Region | Bounding box (W, S, E, N) |
-|---|---|---|
-| `west.mbtiles` | Western Bulgaria | 22.30, 41.20, 25.35, 44.25 |
-| `east.mbtiles` | Eastern Bulgaria | 25.25, 41.20, 28.70, 44.25 |
+- `manifest.json`: bounding box, zoom range, format, release tag, download URL, and the coverage polygon (GeoJSON) the app draws.
+- `versions.json`: current version, size, SHA-256 and asset name.
 
-- `manifest.json`: bounding boxes, zoom range, format, release tag, download paths.
-- `versions.json`: current version, size, SHA-256 and asset name per region.
+## Releases
+
+- **2.0.0**: one pack for the whole country (`bulgaria.mbtiles`), clipped to the border.
+- **1.0.0**: two rectangular packs (`west.mbtiles`, `east.mbtiles`). Superseded.
