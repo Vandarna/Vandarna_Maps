@@ -1,0 +1,16 @@
+{
+  "west": {
+    "version": "1.0.0",
+    "bytes": 220491776,
+    "sha256": "24ec98fb23c0d0128e343be1e331c792391a0664ccc86df63858388f03487c79",
+    "asset": "west.mbtiles",
+    "url": "https://github.com/Vandarna/Vandarna_Maps/releases/download/v1.0.0/west.mbtiles"
+  },
+  "east": {
+    "version": "1.0.0",
+    "bytes": 178769920,
+    "sha256": "bf30f1f9a20e95eb7667c3d955459dcae02120db65898934de5e35503c881475",
+    "asset": "east.mbtiles",
+    "url": "https://github.com/Vandarna/Vandarna_Maps/releases/download/v1.0.0/east.mbtiles"
+  }
+}
